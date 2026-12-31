@@ -3,65 +3,231 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DhamRath — Trusted Pilgrimage & Dham Yatra Partner</title>
+  <title>DhamRath — Trusted Pilgrimage &amp; Dham Yatra Partner</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #F8FAFC; color: #0F172A; line-height: 1.6; }
-    header { background: linear-gradient(135deg, #070E20 0%, #10244D 100%); color: #fff; padding: 56px 20px 48px; text-align: center; }
-    .badge { display: inline-block; background: rgba(240,180,41,0.16); border: 1px solid rgba(240,180,41,0.45); color: #FDE68A; padding: 5px 14px; border-radius: 20px; font-size: 12px; font-weight: 700; letter-spacing: 0.6px; margin-bottom: 14px; }
-    h1 { font-size: 34px; font-weight: 800; margin-bottom: 10px; }
-    .sub { max-width: 600px; margin: 0 auto 24px; color: #CBD5E1; font-size: 16px; }
-    .cta { display: inline-block; background: #EA580C; color: #fff; text-decoration: none; padding: 12px 24px; border-radius: 10px; font-weight: 700; }
-    main { max-width: 880px; margin: 36px auto; padding: 0 20px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 32px; }
-    .card { background: #fff; border: 1px solid #E2E8F0; border-radius: 14px; padding: 20px; }
-    .card h3 { color: #0B1733; font-size: 17px; margin-bottom: 6px; }
-    .card p { color: #475569; font-size: 14px; }
-    .contact { background: #fff; border: 1px solid #E2E8F0; border-radius: 14px; padding: 22px; }
-    footer { text-align: center; padding: 28px 20px; color: #64748B; font-size: 13px; border-top: 1px solid #E2E8F0; margin-top: 40px; }
-    footer a { color: #0B1733; text-decoration: none; font-weight: 600; margin: 0 10px; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #0b1226 0%, #141933 60%, #1e293b 100%);
+      color: #ffffff;
+      padding: 56px 20px 64px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(240, 180, 41, 0.16);
+      color: #f0b429;
+      border: 1px solid rgba(240, 180, 41, 0.45);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      margin-bottom: 16px;
+    }
+    header h1 { font-size: 40px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 12px; }
+    header p { max-width: 680px; margin: 0 auto 24px; color: #cbd5e1; font-size: 16px; }
+    .cta-btn {
+      display: inline-block;
+      background: #ea580c;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 26px;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 40px 20px; }
+    .section-title { font-size: 24px; font-weight: 800; color: #0f172a; margin-bottom: 8px; }
+    .section-sub { color: #475569; font-size: 15px; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-bottom: 44px; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    .card h3 { font-size: 18px; color: #0f172a; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: #475569; }
+    .pill {
+      display: inline-block;
+      background: #fff7ed;
+      color: #c2410c;
+      border: 1px solid #fed7aa;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .price {
+      font-size: 22px;
+      font-weight: 800;
+      color: #141933;
+      margin-top: 14px;
+    }
+    .price span { font-size: 13px; font-weight: 600; color: #64748b; }
+    .meta { font-size: 13px; color: #64748b; margin-top: 6px; }
+    .about-box, .contact-box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 32px;
+    }
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 14px; }
+    .contact-item strong { display: block; font-size: 13px; color: #64748b; text-transform: uppercase; letter-spacing: 0.4px; }
+    .contact-item span, .contact-item a { font-size: 15px; color: #0f172a; font-weight: 600; text-decoration: none; }
+    .note-bar {
+      background: #f1f5f9;
+      border-left: 4px solid #ea580c;
+      padding: 14px 16px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      color: #334155;
+      margin-bottom: 36px;
+    }
+    footer {
+      background: #0b1226;
+      color: #94a3b8;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 14px;
+    }
+    footer a { color: #f0b429; text-decoration: none; margin: 0 8px; font-weight: 600; }
+    footer .links { margin-top: 10px; }
   </style>
 </head>
 <body>
   <header>
-    <div class="badge">PILGRIMAGE TRAVEL PLATFORM</div>
+    <div class="badge">PILGRIMAGE TRAVEL &amp; YATRA PLATFORM</div>
     <h1>DhamRath</h1>
-    <p class="sub">Sacred Yatras, effortlessly planned. Verified temple tour packages, live train tracking, and reliable partner cabs for families and senior citizens across India.</p>
-    <a class="cta" href="mailto:support.dhamrath@gmail.com">Contact Yatra Desk</a>
+    <p>Sacred Yatras, effortlessly planned. Verified temple tour packages, dedicated partner cabs, and travel planning tools for families and senior citizens across India.</p>
+    <a class="cta-btn" href="mailto:support.dhamrath@gmail.com">Contact Yatra Desk</a>
   </header>
 
-  <main>
+  <main class="container">
+    <section class="about-box">
+      <h2 class="section-title">About DhamRath</h2>
+      <p style="color:#475569; font-size:15px;">
+        DhamRath is an Indian pilgrimage travel and mobility platform (Android App: <strong>com.dhamrath.app</strong>) built to help families and senior citizens book transparent, comfortable temple tours and KYC-verified private cabs. Customers can browse curated itineraries, reserve with a 20% advance payment online, and receive instant digital PDF booking receipts.
+      </p>
+    </section>
+
+    <h2 class="section-title">Our Core Services</h2>
+    <p class="section-sub">Everything needed for a safe, well-managed family pilgrimage.</p>
     <div class="grid">
       <div class="card">
         <h3>Curated Dham Packages</h3>
-        <p>Senior-friendly itineraries covering major Indian pilgrimage circuits with transparent pricing, comfortable stays, and guided darshan.</p>
-      </div>
-      <div class="card">
-        <h3>Live Train Planner</h3>
-        <p>Check live running status, routes, and seat availability for pilgrimage trains directly inside the DhamRath mobile app.</p>
+        <p>Senior-friendly itineraries covering major Indian pilgrimage circuits with clean stays, temple transfers, and guided darshan assistance.</p>
       </div>
       <div class="card">
         <h3>Verified Partner Cabs</h3>
-        <p>Book KYC-verified cars and tempo travellers with transparent per-km rates and downloadable PDF booking receipts.</p>
+        <p>Book KYC-verified sedans, SUVs, and tempo travellers with transparent per-km rates, experienced drivers, and downloadable PDF receipts.</p>
+      </div>
+      <div class="card">
+        <h3>Live Train Information Tool</h3>
+        <p>Check train schedules, running status, and route planning inside the DhamRath app for convenience. (Actual train tickets are governed by Indian Railways / IRCTC.)</p>
       </div>
     </div>
 
-    <div class="contact">
-      <h3>Official Support & Contact</h3>
-      <p style="margin-top:8px; color:#475569;">
-        <strong>Email:</strong> support.dhamrath@gmail.com<br />
-        <strong>WhatsApp Desk:</strong> +91 98013 48548<br />
-        <strong>App Package:</strong> com.dhamrath.app
-      </p>
+    <h2 class="section-title">Popular Dham Tour Packages (INR Pricing)</h2>
+    <p class="section-sub">Transparent per-person pricing. Bookings can be confirmed with a 20% advance payment via UPI, Cards, or Net Banking.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="pill">ODISHA DHAM</span>
+        <h3>Puri Jagannath, Konark &amp; Bhubaneswar</h3>
+        <p>3 Days / 2 Nights • Hotel stay, AC local transfers, Jagannath Darshan &amp; Konark Sun Temple tour.</p>
+        <div class="price">₹4,999 <span>/ person onwards</span></div>
+        <div class="meta">Advance to confirm: 20% (₹1,000)</div>
+      </div>
+      <div class="card">
+        <span class="pill">KASHI &amp; AYODHYA</span>
+        <h3>Varanasi, Ayodhya &amp; Prayagraj Yatra</h3>
+        <p>5 Days / 4 Nights • Senior-friendly hotels, Kashi Vishwanath, Ram Mandir &amp; Triveni Sangam transfers.</p>
+        <div class="price">₹8,999 <span>/ person onwards</span></div>
+        <div class="meta">Advance to confirm: 20% (₹1,800)</div>
+      </div>
+      <div class="card">
+        <span class="pill">SOUTH DHAM</span>
+        <h3>Tirupati Balaji &amp; Rameshwaram Circuit</h3>
+        <p>5 Days / 4 Nights • Family stays, AC cab transfers, temple assistance &amp; flexible pace for elders.</p>
+        <div class="price">₹11,499 <span>/ person onwards</span></div>
+        <div class="meta">Advance to confirm: 20% (₹2,300)</div>
+      </div>
+      <div class="card">
+        <span class="pill">UTTARAKHAND</span>
+        <h3>Char Dham Family Yatra</h3>
+        <p>10 Days / 9 Nights • Yamunotri, Gangotri, Kedarnath &amp; Badrinath road itinerary with stays &amp; meals.</p>
+        <div class="price">₹24,999 <span>/ person onwards</span></div>
+        <div class="meta">Advance to confirm: 20% (₹5,000)</div>
+      </div>
     </div>
+
+    <h2 class="section-title">Verified Partner Cab Tariff (INR)</h2>
+    <p class="section-sub">Outstation &amp; temple-circuit vehicles with verified RC documents.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="pill">4 SEATER AC</span>
+        <h3>Sedan (Dzire / Etios)</h3>
+        <p>Ideal for small families and temple darshan transfers.</p>
+        <div class="price">₹13 <span>/ km onwards</span></div>
+      </div>
+      <div class="card">
+        <span class="pill">6–7 SEATER AC</span>
+        <h3>SUV (Ertiga / Innova)</h3>
+        <p>Spacious comfort for senior citizens and multi-day highway trips.</p>
+        <div class="price">₹18 <span>/ km onwards</span></div>
+      </div>
+      <div class="card">
+        <span class="pill">12–17 SEATER AC</span>
+        <h3>Tempo Traveller</h3>
+        <p>Best for joint families and community pilgrimage groups.</p>
+        <div class="price">₹24 <span>/ km onwards</span></div>
+      </div>
+    </div>
+
+    <div class="note-bar">
+      <strong>Payment &amp; Pricing Note:</strong> Final package or cab fares depend on travel dates, group size, and pickup city, and are displayed clearly inside the DhamRath mobile app before checkout. Online payments are processed securely in INR.
+    </div>
+
+    <section class="contact-box" id="contact">
+      <h2 class="section-title">Official Support &amp; Contact Us</h2>
+      <p style="color:#475569; font-size:14.5px;">For bookings, itinerary customisation, cancellations, or refund queries, reach our support desk:</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <strong>Email Support</strong>
+          <a href="mailto:support.dhamrath@gmail.com">support.dhamrath@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <strong>Phone &amp; WhatsApp Desk</strong>
+          <a href="tel:+919801348548">+91 98013 48548</a>
+        </div>
+        <div class="contact-item">
+          <strong>Operational Address</strong>
+          <span>[Apna Exact Shop/House No., Area], Angul, Odisha, India</span>
+        </div>
+        <div class="contact-item">
+          <strong>Support Hours &amp; App ID</strong>
+          <span>Mon–Sun, 8:00 AM – 9:00 PM IST • com.dhamrath.app</span>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 DhamRath. All rights reserved.</p>
-    <p style="margin-top:8px;">
-      <a href="./privacy.html">Privacy Policy</a> |
-      <a href="./terms.html">Terms of Service</a>
-    </p>
+    <div>&copy; 2026 DhamRath. All rights reserved.</div>
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a> |
+      <a href="terms.html">Terms of Service</a> |
+      <a href="refund.html">Refund &amp; Cancellation Policy</a>
+    </div>
   </footer>
 </body>
 </html>
